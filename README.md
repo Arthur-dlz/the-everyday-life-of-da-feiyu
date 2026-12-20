@@ -22,4 +22,4 @@ The mascot art is an original character design by the author (chibi maid version
 
 ## License
 
-MIT. See `LICENSE`.
+MITNC-1.0 (MIT + NO CLAUDE). See `LICENSE`.
